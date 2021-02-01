@@ -1,0 +1,1 @@
+Information about the checksum of The Sims 2 GBA will follow in the future here.

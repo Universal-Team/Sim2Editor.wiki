@@ -1,0 +1,1 @@
+Why is The Sims 2 GBA & NDS soo much underrated? ;P You should really play it. :P

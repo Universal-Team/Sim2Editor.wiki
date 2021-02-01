@@ -1,0 +1,1 @@
+Information about the checksum in The Sims 2 NDS will follow here in the future.

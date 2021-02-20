@@ -1,13 +1,13 @@
 <details>
  <summary>GBA Researches</summary>
 
-* [Checksum](https://github.com/SuperSaiyajinStackZ/Sim2Editor/wiki/Checksum-%5BGBA%5D)
+* [Checksum](https://github.com/Universal-Team/Sim2Editor/wiki/Checksum-%5BGBA%5D)
 </details>
 
 <details>
  <summary>NDS Researches</summary>
 
-* [Checksum](https://github.com/SuperSaiyajinStackZ/Sim2Editor/wiki/Checksum-%5BNDS%5D)
+* [Checksum](https://github.com/Universal-Team/Sim2Editor/wiki/Checksum-%5BNDS%5D)
 </details>
 
 <details>
